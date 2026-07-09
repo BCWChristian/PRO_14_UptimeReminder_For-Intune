@@ -5,7 +5,10 @@
     Checks if the uptime is greater than 14 days.
 #>
 
-$thresholdDays = 14
+param(
+    [int]$ThresholdDays = 14
+)
+$thresholdDays = $ThresholdDays
 
 $os = Get-CimInstance Win32_OperatingSystem
 $uptime = (Get-Date) - $os.LastBootUpTime
