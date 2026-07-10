@@ -6,7 +6,7 @@
 #>
 
 param(
-    [int]$ThresholdDays = 14
+    [int]$ThresholdDays = 7
 )
 $thresholdDays = $ThresholdDays
 
@@ -16,8 +16,11 @@ $uptimeDays = [math]::Round($uptime.TotalDays, 1)
 
 if ($uptimeDays -gt $thresholdDays) {
     Write-Output "Non-Compliant: Uptime is $uptimeDays days (threshold: $thresholdDays)."
+    Write-Output "Neustart empfohlen, um Leistung und Sicherheit sicherzustellen."
+    Write-Output "Restart recommended to ensure performance and security."
     exit 1
 }
 
 Write-Output "Compliant: Uptime is $uptimeDays days."
+
 exit 0

@@ -13,8 +13,8 @@ $Template = @"
 <toast>
   <visual>
     <binding template="ToastGeneric">
-      <text>Neustart empfohlen</text>
-      <text>Gerät läuft seit $uptimeDays Tagen ohne Neustart. Bitte starte es zeitnah neu, um Updates und Performance sicherzustellen.</text>
+      <text>Neustart empfohlen, um Leistung und Sicherheit sicherzustellen.</text>
+      <text>Restart recommended to ensure performance and security.</text>
     </binding>
   </visual>
 </toast>
